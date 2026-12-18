@@ -1,6 +1,9 @@
 <?php require APP_ROOT . '/app/Views/layout/header.php'; ?>
 <h1>Список пользователей</h1>
-<p><a class="button" href="?action=create">Добавить пользователя</a></p>
+<p>
+    <a class="button" href="?action=create">Добавить пользователя</a>
+    <a class="button" href="?action=courses">Каталог курсов</a>
+</p>
 <ul class="user-list">
 <?php foreach ($users as $user): ?>
     <li class="user-list__item">
